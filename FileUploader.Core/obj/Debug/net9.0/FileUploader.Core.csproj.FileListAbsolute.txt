@@ -1,0 +1,13 @@
+C:\Users\OKONIZE\source\TutorialWithKodex\FileUploaderService\FileUploader.Core\bin\Debug\net9.0\FileUploader.Core.deps.json
+C:\Users\OKONIZE\source\TutorialWithKodex\FileUploaderService\FileUploader.Core\bin\Debug\net9.0\FileUploader.Core.dll
+C:\Users\OKONIZE\source\TutorialWithKodex\FileUploaderService\FileUploader.Core\bin\Debug\net9.0\FileUploader.Core.pdb
+C:\Users\OKONIZE\source\TutorialWithKodex\FileUploaderService\FileUploader.Core\obj\Debug\net9.0\FileUploader.Core.csproj.AssemblyReference.cache
+C:\Users\OKONIZE\source\TutorialWithKodex\FileUploaderService\FileUploader.Core\obj\Debug\net9.0\FileUploader.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\OKONIZE\source\TutorialWithKodex\FileUploaderService\FileUploader.Core\obj\Debug\net9.0\FileUploader.Core.AssemblyInfoInputs.cache
+C:\Users\OKONIZE\source\TutorialWithKodex\FileUploaderService\FileUploader.Core\obj\Debug\net9.0\FileUploader.Core.AssemblyInfo.cs
+C:\Users\OKONIZE\source\TutorialWithKodex\FileUploaderService\FileUploader.Core\obj\Debug\net9.0\FileUploader.Core.csproj.CoreCompileInputs.cache
+C:\Users\OKONIZE\source\TutorialWithKodex\FileUploaderService\FileUploader.Core\obj\Debug\net9.0\FileUploader.Core.sourcelink.json
+C:\Users\OKONIZE\source\TutorialWithKodex\FileUploaderService\FileUploader.Core\obj\Debug\net9.0\FileUploader.Core.dll
+C:\Users\OKONIZE\source\TutorialWithKodex\FileUploaderService\FileUploader.Core\obj\Debug\net9.0\refint\FileUploader.Core.dll
+C:\Users\OKONIZE\source\TutorialWithKodex\FileUploaderService\FileUploader.Core\obj\Debug\net9.0\FileUploader.Core.pdb
+C:\Users\OKONIZE\source\TutorialWithKodex\FileUploaderService\FileUploader.Core\obj\Debug\net9.0\ref\FileUploader.Core.dll

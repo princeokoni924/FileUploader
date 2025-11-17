@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/FileUploaderService/CopilotIndices/17.14.734.62261
+/FileUploader.Api/appsettings.json
+/.vs/FileUploaderService
+*.json
